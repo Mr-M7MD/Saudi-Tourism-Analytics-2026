@@ -42,7 +42,7 @@ By leveraging strategic AI-driven analytics, the dashboard dynamically calculate
 ---
 
 ## 👨‍💻 Developer Information
-**Mohammed Ayed Al-Mutairi**  
+**Mohammed Ayedh Al-Mutairi**  
 *MIS Graduate | Data Analytics Specialist*
 
 *Passionate about transforming raw data into strategic business solutions. This project was developed during my learning journey in Cape Town, South Africa 🇿🇦.*
@@ -93,7 +93,7 @@ By leveraging strategic AI-driven analytics, the dashboard dynamically calculate
 ---
 
 ## 👨‍💻 معلومات المطور
-**محمد عايد المطيري**  
+**محمد عايض المطيري**  
 *خريج نظم المعلومات الإدارية | أخصائي تحليل البيانات*
 
 *شغوف بتحويل البيانات الأولية إلى حلول أعمال استراتيجية. تم تطوير هذا المشروع خلال رحلتي التعليمية في كيب تاون، جنوب أفريقيا 🇿🇦.*
